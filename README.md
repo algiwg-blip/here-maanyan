@@ -1,2 +1,0 @@
-# here-maanyan
-maanyan eleh
